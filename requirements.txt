@@ -16,7 +16,7 @@ uvicorn
 fastapi
 
 # logging -------------------------------------
-tensorboard>=2.4.1
+tensorboard>=2.20.0
 # wandb
 
 # plotting ------------------------------------
